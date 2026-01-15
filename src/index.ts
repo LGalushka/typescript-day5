@@ -1,2 +1,3 @@
-import './text.js'
+//import './text.js'
+import './generic.js'
   
