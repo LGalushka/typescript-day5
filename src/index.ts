@@ -1,2 +1,2 @@
-console.log("Hello TS");
- 
+import './text.js'
+  
