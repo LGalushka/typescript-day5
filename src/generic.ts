@@ -146,12 +146,12 @@ function getLatItem<T>(response: PaginatedResponse<T>): T | undefined {
   return response.data.at(-1);
 }
 
-interface User {
+interface Users {
   id: number;
   name: string;
 }
 
-const apiResponse: PaginatedResponse<User> = {
+const apiResponse: PaginatedResponse<Users> = {
   data: [
     { id: 1, name: "Maria" },
     { id: 2, name: "Cristian"}
